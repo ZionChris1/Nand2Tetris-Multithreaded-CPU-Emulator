@@ -202,8 +202,8 @@ public class CPUEmulatorComponent extends HackSimulatorComponent implements CPUE
         pc1.setBounds(new Rectangle(35, 547, pc1.getWidth(), pc1.getHeight()));
         a.setBounds(new Rectangle(278, 527, a.getWidth(), a.getHeight()));
         a1.setBounds(new Rectangle(278, 547, a1.getWidth(), a1.getHeight()));
-        d.setBounds(new Rectangle(646, 351, d.getWidth(), d.getHeight()));
-        d1.setBounds(new Rectangle(646, 371, d1.getWidth(), d1.getHeight()));
+        d.setBounds(new Rectangle(846, 373, d.getWidth(), d.getHeight()));
+        d1.setBounds(new Rectangle(846, 495, d1.getWidth(), d1.getHeight()));
         screen.setToolTipText("Screen");
         screen.setBounds(new Rectangle(476, 25, screen.getWidth(), screen.getHeight()));
         keyboard.setBounds(new Rectangle(476, 285, keyboard.getWidth(), keyboard.getHeight()));
@@ -211,8 +211,8 @@ public class CPUEmulatorComponent extends HackSimulatorComponent implements CPUE
         ram.setBounds(new Rectangle(264, 25, ram.getWidth(), ram.getHeight()));
         rom.setVisibleRows(29);
         rom.setBounds(new Rectangle(20, 25, rom.getWidth(), rom.getHeight()));
-        alu.setBounds(new Rectangle(476, 414, alu.getWidth(), alu.getHeight()));
-        alu1.setBounds(new Rectangle(856, 414, alu1.getWidth(), alu1.getHeight()));
+        alu.setBounds(new Rectangle(476, 314, alu.getWidth(), alu.getHeight()));
+        alu1.setBounds(new Rectangle(476, 314+alu.getHeight(), alu1.getWidth(), alu1.getHeight()));
 
         bus.setBounds(new Rectangle(0, 0, EMULATOR_WIDTH , EMULATOR_HEIGHT));
         bus1.setBounds(new Rectangle(0, 0, EMULATOR_WIDTH , EMULATOR_HEIGHT));
