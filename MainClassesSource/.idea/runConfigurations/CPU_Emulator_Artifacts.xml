@@ -1,0 +1,17 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="CPU Emulator" type="JarApplication">
+    <option name="JAR_PATH" value="$PROJECT_DIR$/../InstallDir/bin/lib/CPUEmulatorLauncher.jar" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/../InstallDir" />
+    <method v="2">
+      <option name="BuildArtifacts" enabled="true">
+        <artifact name="unnamed" />
+        <artifact name="Hack:jar" />
+        <artifact name="HackGUI:jar" />
+        <artifact name="Simulators:jar" />
+        <artifact name="SimulatorsGUI:jar" />
+        <artifact name="Compilers:jar" />
+        <artifact name="CPU Emulator Launcher:jar" />
+      </option>
+    </method>
+  </configuration>
+</component>

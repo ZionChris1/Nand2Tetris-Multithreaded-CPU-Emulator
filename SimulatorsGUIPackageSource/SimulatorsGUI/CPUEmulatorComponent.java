@@ -211,8 +211,8 @@ public class CPUEmulatorComponent extends HackSimulatorComponent implements CPUE
         ram.setBounds(new Rectangle(264, 25, ram.getWidth(), ram.getHeight()));
         rom.setVisibleRows(29);
         rom.setBounds(new Rectangle(20, 25, rom.getWidth(), rom.getHeight()));
-        alu.setBounds(new Rectangle(551, 414, alu.getWidth(), alu.getHeight()));
-        alu1.setBounds(new Rectangle(921, 414, alu1.getWidth(), alu1.getHeight()));
+        alu.setBounds(new Rectangle(476, 414, alu.getWidth(), alu.getHeight()));
+        alu1.setBounds(new Rectangle(856, 414, alu1.getWidth(), alu1.getHeight()));
 
         bus.setBounds(new Rectangle(0, 0, EMULATOR_WIDTH , EMULATOR_HEIGHT));
         bus1.setBounds(new Rectangle(0, 0, EMULATOR_WIDTH , EMULATOR_HEIGHT));

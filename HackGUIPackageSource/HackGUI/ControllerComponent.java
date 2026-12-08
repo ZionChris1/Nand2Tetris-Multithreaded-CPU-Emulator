@@ -36,8 +36,8 @@ public class ControllerComponent extends JFrame implements ControllerGUI,
     protected static final int TOOLBAR_HEIGHT = 55;
 
     // The dimensions of this window.
-    private static final int CONTROLLER_WIDTH = 1024;
-    private static final int CONTROLLER_HEIGHT = 741;
+    private static final int CONTROLLER_WIDTH = 1231;
+    private static final int CONTROLLER_HEIGHT = 747;
 
     // The dimensions of the toolbar's separator.
     protected static final Dimension separatorDimension = new Dimension(3, TOOLBAR_HEIGHT - 5);

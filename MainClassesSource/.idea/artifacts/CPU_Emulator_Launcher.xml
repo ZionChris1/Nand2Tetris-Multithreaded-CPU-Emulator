@@ -1,0 +1,10 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="CPU Emulator Launcher:jar">
+    <output-path>$PROJECT_DIR$/../InstallDir/bin/lib</output-path>
+    <root id="archive" name="CPUEmulatorLauncher.jar">
+      <element id="directory" name="META-INF">
+        <element id="file-copy" path="$PROJECT_DIR$/.idea/launcher/MANIFEST.MF" />
+      </element>
+    </root>
+  </artifact>
+</component>

@@ -1,0 +1,5 @@
+Manifest-Version: 1.0
+Main-Class: CPUEmulatorMain
+Class-Path: ../classes/ Hack.jar HackGUI.jar Simulators.jar
+  SimulatorsGUI.jar Compilers.jar
+
